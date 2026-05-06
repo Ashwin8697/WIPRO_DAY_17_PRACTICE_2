@@ -1,0 +1,23 @@
+﻿@model StudentModel
+
+<h2>This is a Student Form</h2>
+
+<form asp-action="Index" method="post">
+
+    <label>Name:</label>
+    <input asp-for="Name" />
+    <br />
+
+    <label>Age:</label>
+    <input asp-for="Age" />
+    <br />
+
+    <button type="submit">Submit</button>
+
+</form>
+
+@if (Model != null)
+{
+    <p>Name: @Model.Name</p>
+    <p>Age: @Model.Age</p>
+}
